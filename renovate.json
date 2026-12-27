@@ -1,0 +1,12 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended", "helpers:pinGitHubActionDigests", "docker:pinDigests"],
+  "timezone": "America/New_York",
+  "schedule": ["* 17-23 * * 5", "* * * * 0,6"],
+  "automerge": false,
+  "minimumReleaseAge": "3 days",
+  "osvVulnerabilityAlerts": true,
+  "packageRules": [
+    { "matchUpdateTypes": ["pin", "pinDigest"], "groupName": null }
+  ]
+}
